@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoplya Games</title>
+<meta name="description" content="Hoplya Games is an independent game studio from Ukraine. Our first game is Atom & Dust, puzzles from real physics.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    --bg: #fbf8f6; --card: #ffffff; --ink: #23182e; --muted: #6b6274; --line: #ebe5e9;
+    --coral: #ff6b4a; --shadow: 0 1px 2px rgba(35, 24, 46, .06), 0 8px 24px rgba(35, 24, 46, .06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15101b; --card: #1d1625; --ink: #f1edf4; --muted: #a89fb1; --line: #2e2638;
+            --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px rgba(0, 0, 0, .25); }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 16px 40px; }
+  a { color: inherit; }
+  .logo { display: block; width: 240px; max-width: 70%; height: auto; color: var(--ink); }
+  .intro { font-size: 20px; margin: 28px 0 48px; max-width: 34em; }
+  h2 { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+  .game { background: var(--card); border: 1px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow); }
+  .game img.banner { display: block; width: 100%; height: auto; aspect-ratio: 1024 / 500; background: #120c10; }
+  .game-body { display: flex; gap: 16px; align-items: flex-start; padding: 20px; }
+  .game-body img.icon { width: 64px; height: 64px; border-radius: 16px; flex: none; }
+  .game h3 { margin: 0; font-size: 22px; line-height: 1.3; }
+  .game p { margin: 4px 0 0; }
+  .status { display: inline-block; margin-top: 10px; font-size: 14px; padding: 2px 10px; border-radius: 99px;
+            background: color-mix(in srgb, var(--coral) 14%, transparent); color: var(--ink); }
+  .links { margin-top: 12px; font-size: 15px; }
+  .links a { color: var(--muted); }
+  .contact { margin-top: 48px; }
+  footer { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+  <svg class="logo" viewBox="-40 -40 2272 666" role="img" aria-label="Hoplya Games">
+    <rect width="512" height="512" rx="124" fill="#FF6B4A"/>
+    <g fill="#FFFFFF">
+      <circle cx="124" cy="350" r="7" opacity="0.45"/>
+      <circle cx="148.7" cy="275.4" r="8" opacity="0.55"/>
+      <circle cx="174.7" cy="219.8" r="9" opacity="0.62"/>
+      <circle cx="202.1" cy="183" r="10" opacity="0.7"/>
+      <circle cx="230.8" cy="165.2" r="11" opacity="0.78"/>
+      <circle cx="260.9" cy="166.3" r="12" opacity="0.86"/>
+      <circle cx="292.3" cy="186.2" r="13" opacity="0.94"/>
+      <circle cx="346" cy="256" r="50"/>
+    </g>
+    <g transform="translate(658 44) scale(2.0846)" fill="none" stroke="currentColor" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 33 V187 M13 140 A47 47 0 0 1 107 140 V187"/>
+      <circle cx="202" cy="140" r="47" stroke="#FF6B4A"/>
+      <path d="M297 93 V247"/>
+      <circle cx="344" cy="140" r="47"/>
+      <path d="M439 33 V187"/>
+      <path d="M487 93 V140 A47 47 0 0 0 581 140 M581 93 V200 A47 47 0 0 1 510 241"/>
+      <circle cx="676" cy="140" r="47"/>
+      <path d="M723 93 V187"/>
+    </g>
+  </svg>
+
+  <p class="intro">Hoplya Games is an independent game studio from Ukraine. We make small games for phones that are easy to pick up and worth coming back to.</p>
+
+  <h2>Games</h2>
+  <article class="game">
+    <img class="banner" src="atom-and-dust/feature.png" alt="Atom &amp; Dust: atoms, a proton of three quarks and a uranium fission on a dark background" width="1024" height="500">
+    <div class="game-body">
+      <img class="icon" src="atom-and-dust/icon.png" alt="" width="64" height="64">
+      <div>
+        <h3>Atom &amp; Dust</h3>
+        <p>Step-by-step puzzles where the rules are real physics: carry current through metal, start a chain reaction, travel the chart of nuclides.</p>
+        <span class="status">Coming soon to Google Play</span>
+        <div class="links"><a href="atom-and-dust/privacy/">Privacy policy</a></div>
+      </div>
+    </div>
+  </article>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:hoplyagames@gmail.com">hoplyagames@gmail.com</a></p>
+  </section>
+</main>
+<footer>© 2026 Hoplya Games</footer>
+</body>
+</html>
